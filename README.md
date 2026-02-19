@@ -62,7 +62,7 @@ Wine is a compatability layer capable for running Windows applications on Linux.
 
 ### Using PyInstaller:
 requirements:
-	- **yourDevProjectIcon.ico (optional)**: located at `yourDevProject/yourDevProjectIcon.ico`, th icon that will be used to represent your exe
+  - **yourDevProjectIcon.ico (optional)**: located at `yourDevProject/yourDevProjectIcon.ico`, the icon that will be used to represent your exe
 	- **"Your Dev Project"**: name of the .exe file created
 	- **mainPythonScript.py**: located at `yourDevProject/mainPythonScript.py`, the script you start to run your project
 
@@ -118,5 +118,5 @@ similarity for the .spec file
 Since the `build` folder containing the executable was created in a Docker container through a shared volume, we need to return privledges to the user of the folder so that it can later be deleted
 
 ```
->> sudo chown -R $USER: buid
+>> sudo chown -R $USER: build
 ```
